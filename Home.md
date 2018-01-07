@@ -1,6 +1,6 @@
 # Welcome to the LaFerrari wiki!
 
-Here you will find the API documented for the LaFerrari template.
+API documentation for the LaFerrari admin template.
 
 ## Directives
 
